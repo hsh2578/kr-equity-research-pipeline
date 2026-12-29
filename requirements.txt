@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+matplotlib
+pillow
+openpyxl
+python-docx
+PyMuPDF
+playwright
+pykrx
+pytest
